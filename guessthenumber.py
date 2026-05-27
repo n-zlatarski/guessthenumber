@@ -21,8 +21,7 @@ while True:
     else:
         print("Not six seven Sadge.")
     if number == secret_number:
-        print(
-            f"Congratulations! You guessed the correct number in {attempts} attempts!")
+        print(f"Congratulations! You guessed the correct number in {attempts} attempts!")
         break
     elif number < secret_number:
         print("Too low! Try again.")
